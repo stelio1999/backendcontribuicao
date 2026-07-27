@@ -1,0 +1,16 @@
+# backend/.gitignore
+node_modules/
+.env
+dist/
+build/
+*.log
+.DS_Store
+coverage/
+.nyc_output/
+.vscode/
+*.swp
+*.swo
+*~
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
