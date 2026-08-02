@@ -17,7 +17,8 @@ const app = express();
 // Middleware
 const allowedOrigins = [
   'http://localhost:5173',
-  'https://contribuicao-black.vercel.app'
+  'https://contribuicaoxvii.vercel.app'
+  
 ];
 
 app.use(cors({
